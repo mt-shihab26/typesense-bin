@@ -1,1 +1,4 @@
 typesense-server-*.tar.gz
+typesense-bin*
+pkg
+src

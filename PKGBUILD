@@ -1,7 +1,7 @@
 # Maintainer: pikl <me@pikl.uk>
 _pkgroot=typesense
 pkgname="${_pkgroot}-bin"
-pkgver=0.25.2
+pkgver=29.0
 pkgrel=1
 pkgdesc="A fast, typo-tolerant search engine for building delightful search experiences."
 arch=('x86_64')
@@ -9,11 +9,11 @@ url="https://github.com/typesense/typesense"
 license=('GPL3')
 provides=("${_pkgroot}")
 source=("https://dl.typesense.org/releases/${pkgver}/${_pkgroot}-server-${pkgver}-linux-amd64.tar.gz"
-        'typesense.sysusers' 'typesense.tmpfiles' 'typesense-server.service')
+    'typesense.sysusers' 'typesense.tmpfiles' 'typesense-server.service')
 sha256sums=('0ae08a1401a01a1ab880a8a78d99fc6d1cf4042246e466ef5bbad26805ce849a'
-            'b6075bd95e71f017d46967ccbba2ebcddcd87a55f7770ad67824a296c9d9cb24'
-            '884e2b52f2c4314ee6614a5b7f2d662e48c9ef7e065ada28bcdebfcff924f348'
-            '0b6b12af5ea5c12f0ef4321ab3cfbe54b9c4cf454921d7d6e970e3160631bad7')
+    'b6075bd95e71f017d46967ccbba2ebcddcd87a55f7770ad67824a296c9d9cb24'
+    '884e2b52f2c4314ee6614a5b7f2d662e48c9ef7e065ada28bcdebfcff924f348'
+    '0b6b12af5ea5c12f0ef4321ab3cfbe54b9c4cf454921d7d6e970e3160631bad7')
 
 check() {
     cd "${srcdir}"
